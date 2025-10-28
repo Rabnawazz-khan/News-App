@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart News</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">📰 Smart<span>News</span></div>
+    <div class="search-box">
+      <input type="text" id="search" placeholder="Search news..." />
+      <button id="search-btn">🔍</button>
+    </div>
+  </nav>
+
+  <div class="categories">
+    <button data-category="general" class="active">General</button>
+    <button data-category="technology">Technology</button>
+    <button data-category="sports">Sports</button>
+    <button data-category="health">Health</button>
+    <button data-category="business">Business</button>
+    <button data-category="entertainment">Entertainment</button>
+  </div>
+
+  <main id="news-container" class="news-container"></main>
+
+  <footer>Made with ❤️ by Rab Nawaz</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
